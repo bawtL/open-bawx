@@ -1,0 +1,15 @@
+# bawX / Open bawX — Code Owners
+#
+# Default ownership: bawtL Labs maintainers.
+# All PRs require maintainer review before merge to main.
+
+* @bawtL
+
+# Schema and migrations are higher-impact — require deliberate review.
+/schema/             @bawtL
+/migrations/         @bawtL
+
+# Identity layer changes affect EI continuity — require extra care.
+/core/relationships.py    @bawtL
+/core/curation.py         @bawtL
+/pipeline/extract_identity.py  @bawtL

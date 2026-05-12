@@ -1,0 +1,58 @@
+server:
+  name: "cognitive-core"
+  version: "0.1.0"
+
+database:
+  host: "127.0.0.1"
+  port: 5432
+  dbname: "claude"
+  user: "postgres"
+  password_env: "POSTGRES_PASSWORD"
+
+voyage:
+  api_key_env: "VOYAGE_API_KEY"
+  model: "voyage-3"
+  dimensions: 1024
+
+defaults:
+  person_id: 1
+  search_limit: 5
+  similarity_threshold: 0.3
+  context_days: 7
+  context_recent_limit: 5
+  context_observations_limit: 10
+  context_relationships_limit: 5
+
+env_path: "/home/ops/cloud-stack/.env"
+
+scoring:
+  weights:
+    segment:
+      recency: 0.25
+      emotional: 0.25
+      usage: 0.20
+      relationship: 0.15
+      learning: 0.15
+    observation:
+      recency: 0.15
+      emotional: 0.20
+      usage: 0.20
+      relationship: 0.25
+      learning: 0.20
+  decay_lambda: 0.01
+  importance_weight: 0.3
+  recency_floor: 0.1
+
+contradictions:
+  similarity_threshold: 0.7
+  classification_model: claude-haiku-4-5-20251001
+  auto_resolve_confidence: 0.8
+  max_batch_size: 50
+
+privacy:
+  default_tier: 1
+  classification_model: claude-haiku-4-5-20251001
+  search_max_tier: 1
+  recall_max_tier: 2
+  context_max_tier: 1
+  session_max_tier: 1

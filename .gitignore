@@ -1,0 +1,61 @@
+# Environment
+.env
+.env.*
+!.env.example
+config.yaml
+!config.yaml.template
+
+# Secrets, keys
+*.pem
+*.key
+*.p12
+*.pfx
+.keys/
+secrets/
+
+# Data — chronicles, exports, dumps never belong in the repo
+data/
+exports/
+chronicles/
+*.dump
+*.sql.gz
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+dist/
+build/
+*.egg
+
+# Virtual envs
+.venv/
+venv/
+env/
+.python-version
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+.cursor/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Logs
+*.log
+logs/

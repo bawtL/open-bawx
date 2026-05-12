@@ -1,0 +1,5 @@
+mcp
+psycopg2-binary
+voyageai
+pyyaml
+pytest
